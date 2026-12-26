@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Privacy policy · Mailhub</title>
-<meta name="description" content="Mailhub uses the owner’s authorized mail data to provide a personal inbox dashboard, local rules, search and summaries.">
+<meta name="description" content="Mailhub uses the owner’s authorized mail data to provide a personal inbox dashboard, local rules, search, summaries and optional cleanup.">
 <style>
 *{box-sizing:border-box}
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#14263e;background:#fbfcff;line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -46,16 +46,16 @@ footer a{margin-left:18px}
 <article>
 <div class="kicker">Mailhub</div>
 <h1>Privacy policy</h1>
-<p class="intro">Mailhub uses the owner’s authorized mail data to provide a personal inbox dashboard, local rules, search and summaries.</p>
+<p class="intro">Mailhub uses the owner’s authorized mail data to provide a personal inbox dashboard, local rules, search, summaries and optional cleanup.</p>
 <h2>What Mailhub reads</h2>
-<p>Mailhub checks the identity of each connected Gmail account. It reads message identifiers, the sender, subject, delivery time and a short preview. When the owner requests a specific message, Mailhub can retrieve its text. Mailhub does not send mail or change messages in the mailbox.</p>
+<p>Mailhub checks the identity of each connected Gmail account. It reads message identifiers, the sender, subject, delivery time and a short preview. When the owner requests a specific message, Mailhub can retrieve its text. For recurring lists it checks message authentication and mailing-list headers. Mailhub defaults to read-only access. The owner can enable automatic Trash separately on each account. Google’s modification permission also permits sending, but Mailhub does not send mail. It uses modification access only to move qualifying new messages to Trash.</p>
 <h2>Notifications and processing</h2>
 <p>Google can publish a mailbox address and history identifier to Google Cloud Pub/Sub. Mailhub uses separate Pub/Sub authorization to check subscription access and receive and acknowledge notifications. That permission can also allow management of Pub/Sub resources the connected Google account can access. The app checks Gmail separately for changes. Local rules can extract amounts, tracking information and follow-up reminders.</p>
-<h2>Where information goes</h2>
-<p>Mailhub contacts the connected mail providers and Google for authentication, mail retrieval and change notifications. On the owner’s request, a connected tool such as Codex can receive search results, summaries, previews or selected message text. The tool may process that information outside the device under its own privacy terms. The owner can also export a local summary.</p>
+<h2>Mailing lists and data sharing</h2>
+<p>Mailhub contacts the connected mail providers and Google for authentication, mail retrieval, notifications and any authorized Trash moves. Only after the owner approves a particular recurring list, Mailhub can send a single HTTPS unsubscribe request using the list provider’s signed one-click link on a new message. That provider receives the subscription identifier embedded in the link and the network address and can identify the subscriber. Mailhub does not forward the message or Google credentials to the list provider. On the owner’s request, a connected tool such as Codex can receive search results, summaries, previews or selected message text. The tool may process that information outside the device under its own privacy terms. The owner can also export a local summary.</p>
 <p>Mailhub does not sell mail data or use it for advertising. Mailhub follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, when using or transferring information received from Google APIs.</p>
 <h2>Local storage and deletion</h2>
-<p>During normal operation the local cache holds up to 25 recent inbox previews per account from the last seven days. Selected message bodies are processed on demand and are not saved in that cache. Local rules, account settings, sync records and credentials can persist until removed. Access to credentials is restricted by file permissions. The app uses encrypted connections to providers.</p>
+<p>During normal operation the local cache holds up to 25 recent inbox previews per account from the last seven days. Selected message bodies are processed on demand and are not saved in that cache. Tracker results and list identifiers follow the preview cache. Cleanup logs and pending list approvals expire after seven days during normal operation. Local rules, sender preferences, account settings, sync records and credentials can persist until removed. Access to credentials is restricted by file permissions. The app uses encrypted connections to providers.</p>
 <p>The owner can <a href="https://myaccount.google.com/connections">revoke Google access</a> and remove the local credentials. Once Mailhub detects disconnection, it clears the account’s cached mail and rule history. Separately remove any settings, saved rules, exports or backups. A connected tool may keep its own copy of requested results.</p>
 <h2>This website</h2>
 <p>These public pages contain no mailbox connection, forms or analytics scripts. GitHub Pages logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
@@ -63,6 +63,6 @@ footer a{margin-left:18px}
 <p>For help with data access or deletion, use the support address shown on the Google consent screen.</p>
 </article>
 </main>
-<footer><span>Mailhub · Effective December 25, 2026</span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></footer>
+<footer><span>Mailhub · Effective December 26, 2026</span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></footer>
 </body>
 </html>

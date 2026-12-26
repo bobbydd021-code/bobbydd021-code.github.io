@@ -7,8 +7,8 @@
 <meta name="robots" content="noindex">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="google-site-verification" content="fnBD92Pc6XrxgL-Yj4eyBezKgfwhjRHfO3iobucKJgo" />
-<title>Mailhub · Personal inbox reader</title>
-<meta name="description" content="Mailhub brings recent messages from the owner’s connected inboxes into a private dashboard. The owner can search, review a daily digest and flag follow-ups without changing the original mail.">
+<title>Mailhub · Personal inbox dashboard</title>
+<meta name="description" content="Mailhub brings recent messages from the owner’s connected inboxes into a private dashboard. The owner can search, track bills and deliveries, review a digest and choose optional cleanup actions.">
 <style>
 *{box-sizing:border-box}
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#14263e;background:#fbfcff;line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -44,9 +44,9 @@ footer a{margin-left:18px}
 <body>
 <header><a class="logo" href="./"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#2859d6"/><g stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="7" y="10" width="22" height="16" rx="3"/><path d="m8 12 10 7 10-7"/></g></svg>Mailhub</a><nav aria-label="Main"><a href="./" aria-current="page">Overview</a> <a href="privacy.html">Privacy policy</a> <a href="terms.html">Terms of use</a></nav></header>
 <main>
-<div class="hero"><div><div class="kicker">Personal inbox reader</div>
+<div class="hero"><div><div class="kicker">Personal inbox dashboard</div>
 <h1>One view of recent mail.</h1>
-<p class="intro">Mailhub brings recent messages from the owner’s connected inboxes into a private dashboard. The owner can search, review a daily digest and flag follow-ups without changing the original mail.</p></div><svg viewBox="0 0 300 236" fill="none" aria-hidden="true">
+<p class="intro">Mailhub brings recent messages from the owner’s connected inboxes into a private dashboard. The owner can search, track bills and deliveries, review a digest and choose optional cleanup actions.</p></div><svg viewBox="0 0 300 236" fill="none" aria-hidden="true">
 <circle cx="148" cy="115" r="111" fill="#eaf1ff"/>
 <path d="M22 76c38-36 61-50 92-44M211 206c34-12 57-35 65-63" stroke="#9cb9fb" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
 <ellipse cx="147" cy="211" rx="103" ry="8" fill="#dbe6fb"/>
@@ -63,11 +63,11 @@ footer a{margin-left:18px}
 <h2>Local inbox rules</h2>
 <p>Rules scan message previews for requests that need a reply, invoice amounts and tracking numbers. The results stay in Mailhub unless the owner asks to export or share them with a connected tool.</p>
 <h2>Why Google asks for permission</h2>
-<p>Read-only Gmail access lets Mailhub check the connected account and display messages. Mailhub uses a separate Google Cloud Pub/Sub authorization to receive and acknowledge notifications when an inbox changes. Mailhub cannot send Gmail messages, move them to the trash or mark them as read.</p>
+<p>Read-only Gmail access lets Mailhub check the connected account and display messages. Mailhub uses a separate Google Cloud Pub/Sub authorization to receive and acknowledge notifications when an inbox changes. For automatic Trash, the owner must separately grant Gmail modification access for each account. Google includes sending in that permission. Mailhub never sends mail. It can move new messages from blocked senders and clear spam to Trash. The owner can also approve a one-time unsubscribe request for a specific recurring mailing list.</p>
 <h2>Private access</h2>
 <p>Only the owner uses this installation. The dashboard runs on the owner’s device. This information site has no sign-in or mailbox access.</p>
 <p>Read the <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms of use</a> for more information.</p>
 </main>
-<footer><span>Mailhub · Personal inbox reader</span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></footer>
+<footer><span>Mailhub · Personal inbox dashboard</span><div><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></footer>
 </body>
 </html>
